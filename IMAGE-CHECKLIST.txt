@@ -1,0 +1,13 @@
+Add at least six original or properly licensed coastal Bangladesh photographs here.
+Use these exact filenames so the HTML works without edits:
+coast-01.jpg — river channel / fishing boats (lead image)
+coast-02.jpg — fish market / traders
+coast-03.jpg — village pond / freshwater
+coast-04.jpg — coastal farmland / embankment
+coast-05.jpg — canal / boat crossing
+coast-06.jpg — community gathering / cultural life
+
+For every image, record photographer, location, date and permission/licence.
+Do not present the sample captions or sample interviews as verified reporting.
+Suggested sources: your own field photographs with consent, or openly licensed images
+whose reuse terms you have checked. Keep original attribution in the figcaption.
